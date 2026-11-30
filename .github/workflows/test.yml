@@ -1,0 +1,24 @@
+name: Test Homebrew Formula
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  brew-test:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install formula from local tap
+        run: |
+          brew install --verbose --formula ./Formula/t-mail.rb
+      - name: Run brew test
+        run: |
+          brew test --verbose ./Formula/t-mail.rb
+      - name: Smoke test installed binaries
+        run: |
+          tmail --version
+          t-mail --version
+          tmail doctor
