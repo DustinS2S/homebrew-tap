@@ -11,12 +11,13 @@ jobs:
     runs-on: macos-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Install formula from local tap
+      - name: Tap local repository and install formula
         run: |
-          brew install --verbose --formula ./Formula/t-mail.rb
+          brew tap dustins2s/tap "$(pwd)"
+          brew install --verbose dustins2s/tap/t-mail
       - name: Run brew test
         run: |
-          brew test --verbose ./Formula/t-mail.rb
+          brew test --verbose dustins2s/tap/t-mail
       - name: Smoke test installed binaries
         run: |
           tmail --version
