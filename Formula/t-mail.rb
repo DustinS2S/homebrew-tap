@@ -1,8 +1,8 @@
 class TMail < Formula
   desc "Lightweight, zero-dependency CLI email client for terminal and Termux"
   homepage "https://github.com/DustinS2S/t-mail"
-  url "https://github.com/DustinS2S/t-mail/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "cc2ee766805efe17a615835c70c38feb3943216baf803fb38bb2e0a18dea0cb4"
+  url "https://github.com/DustinS2S/t-mail/archive/refs/tags/v0.4.0.tar.gz"
+  sha256 "2aa6367aea1aec5a04cc9b8154e47f41c5d8b39190be392753ef7a6911147670"
   license "MIT"
   head "https://github.com/DustinS2S/t-mail.git", branch: "main"
 
