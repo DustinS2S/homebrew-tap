@@ -1,8 +1,8 @@
-# DustinS2S Homebrew Tap
+# t-mail Homebrew Tap
 
-Homebrew formulas for tools by [DustinS2S](https://github.com/DustinS2S).
+Official Homebrew tap for **[t-mail](https://github.com/DustinS2S/t-mail)** — a lightweight, zero-dependency CLI email client for terminal and Termux.
 
-## Install `t-mail`
+## Install
 
 ```bash
 brew install dustins2s/tap/t-mail
@@ -15,9 +15,15 @@ brew tap dustins2s/tap
 brew install t-mail
 ```
 
-Verify installation:
+## Upgrade
+
+```bash
+brew update && brew upgrade dustins2s/tap/t-mail
+```
+
+## Verify
 
 ```bash
 tmail --version
-tmail init
+tmail doctor
 ```
